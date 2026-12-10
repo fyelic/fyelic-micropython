@@ -17,8 +17,8 @@ from machine import Pin
 import utime
 
 # Set up trigger pin as an output and echo pin as input
-trigger_pin = 2
-echo_pin = 3
+trigger_pin = 3
+echo_pin = 2
 trigger = Pin(trigger_pin, Pin.OUT)  # Trigger pin sends pulse of current
 echo = Pin(echo_pin, Pin.IN)  # Echo pin receives reflected pulse
 
